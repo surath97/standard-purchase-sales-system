@@ -1,0 +1,198 @@
+
+<div id="header" class="page-header" >
+            <span class="text-center">
+                <h3 style="font-weight: bold"><?php echo $this->companyInfo['comName'];?></h3>
+                <?php
+                $typ	=	$this->input->get("typ");
+
+                if($typ=="petty"){
+                ?>
+                    <h4>Petty Cash</h4>
+                <?php }else{?>
+                    <h4>Payment Voucher</h4>
+
+                <?php } ?>
+
+                <p style="margin: 0px"><?php echo $this->companyInfo['address'];?> Tel- <?php echo $this->companyInfo['phone'];?> Email- <?php echo $this->companyInfo['email'];?></p>
+            </span>
+</div>
+
+<table>
+    <thead>
+    <tr>
+        <td >
+            <div class="page-header-space"></div>
+        </td>
+    </tr>
+    </thead>
+
+    <tbody>
+    <tr>
+        <td>
+            <div class="page" style="">
+
+
+                <table style="width: 100%">
+                    <colgroup>
+                        <col width="20%"/>
+                        <col width="5%"/>
+                        <col width="20%"/>
+                        <col width="10%"/>
+                        <col width="15%"/>
+                        <col width="5%"/>
+                        <col width="20%"/>
+                    </colgroup>
+                    <tr>
+                        <td valign="top">Cheque No</td>
+                        <td valign="top">:</td>
+                        <td valign="top"><?php echo $header[0]->Cheque_No;?></td>
+                        <td valign="top"></td>
+                        <td valign="top">Voucher No</td>
+                        <td valign="top">:</td>
+                        <td valign="top"><?php echo $header[0]->SerialNo;?></td>
+                    </tr>
+                    <tr>
+
+                        <td valign="top">Cheque Date</td>
+                        <td valign="top">:</td>
+                        <td valign="top"><?php echo $header[0]->Cheque_Date;?></td>
+                        <td valign="top"></td>
+                        <td valign="top">Date</td>
+                        <td valign="top">:</td>
+                        <td valign="top"><?php echo $header[0]->Date;?></td>
+                    </tr>
+
+                    <tr>
+
+                        <td valign="top">Bank Account</td>
+                        <td valign="top">:</td>
+                        <td valign="top"><?php echo $header[0]->Acc_Name;?></td>
+                        <td valign="top"></td>
+                        <td valign="top"></td>
+                        <td valign="top"></td>
+                        <td valign="top"><?php ?></td>
+                    </tr>
+
+
+                </table>
+                <br/>
+
+                <table  class="table" border="1" style="">
+                    <colgroup>
+                        <col width="15%"/>
+                        <col width="65%"/>
+                        <col width="20%"/>
+                    </colgroup>
+                    <tr>
+                        <td colspan="2">Particulars</td>
+
+                        <td>Amount</td>
+                    </tr>
+                    <tr>
+                        <td>Payee</td>
+                        <td><?php echo $header[0]->Name_Vendor;echo $header[0]->Name_Customer;?></td>
+                        <td class="text-center" rowspan="2" valign="center"><?php echo number_format($header[0]->Amount,2);?></td>
+                    </tr>
+                    <tr>
+                        <td>Description</td>
+                        <td><?php echo $header[0]->Memo;?></td>
+
+                    </tr>
+                </table>
+                <table class="table grid-table" style="">
+                    <colgroup>
+                        <col width="30%"/>
+                        <col width="30%"/>
+                        <col width="15%"/>
+
+                    </colgroup>
+                    <thead>
+                    <tr>
+                        <th>Narration</th>
+                        <th>Account</th>
+                        <th>Amount</th>
+                    </tr>
+                    </thead>
+                    <tbody>
+                    <?php
+
+                    $z=1;
+                    foreach($grid['res'] as $row) {
+                        ?>
+                        <tr>
+                            <td style="height: 20px;" valign="top" ><?php echo $row->{"Memo"};?></td>
+                            <td style="height: 20px;" valign="top" ><?php echo $row->{"Acc_Name"};?></td>
+                            <td style="height: 20px;" valign="top" class="text-right"><?php echo number_format($row->{"Amount"},2);?></td>
+
+                        </tr>
+                        <?php
+                    }
+                    ?>
+                    <tr>
+                        <td></td>
+                        <td></td>
+                        <td></td>
+
+                    </tr>
+                        <tr class="show-border" style="height: 20px">
+                            <td class="no-show-border"></td>
+                            <td class="text-center "><b> Total</b></td>
+                            <td class="text-right"><b><?php echo number_format($header[0]->Amount,2);?></b></td>
+                        </tr>
+
+
+                    <tr class="no-show-border"  style="height: 20px">
+                        <td colspan="3">
+                            <?php echo ucwords($number);?>
+                        </td>
+
+
+                    </tr>
+                    </tbody>
+                </table>
+
+            </div>
+        </td>
+    </tr>
+    </tbody>
+    <tfoot>
+    <tr>
+        <td >
+            <div class="page-footer-space"></div>
+        </td>
+    </tr>
+    </tfoot>
+
+</table>
+
+
+<div id="footer" class="page-footer text-center" >
+    <br/><br/>
+
+    <div class="col-sm-3" >
+        ...............................<br/>
+        Prepared By
+    </div>
+    <div class="col-sm-3" >
+        ...............................<br/>
+        Checked By
+    </div>
+
+    <div class="col-sm-3" >
+        ...............................<br/>
+        Received By
+    </div>
+    <div class="col-sm-3" >
+        ...............................<br/>
+        Authorized By
+    </div>
+    <br/>
+
+    <?php
+    echo $this->print_footer;
+    ?>
+
+
+
+</div>
+</div>

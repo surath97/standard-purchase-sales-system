@@ -1,0 +1,104 @@
+<!-- Content Wrapper. Contains page content -->
+<div class="content-wrapper">
+    <!-- Content Header (Page header) -->
+    <section class="content-header">
+        <h1>
+            <i class="fa fa-bars"></i>
+            Validations
+            <!--<small>it all starts here</small>-->
+        </h1>
+    </section>
+
+    <!-- Main content -->
+    <section class="content">
+
+        <!-- Default box -->
+        <div class="box">
+            <div class="box-header with-border">
+                <h5 class=" box-title col-sm-11">
+                    <?php
+                    $success_msg = $this->session->flashdata('success_msg');
+                    if (!empty($success_msg)) {
+                        ?>
+                        <div class="alert alert-info information col-sm-10" style="border: 2px solid #0099CC; padding: 10px 40px; border-radius: 10px; font-size:16px">
+                            <i class="fa fa-thumbs-o-up fa-fw"></i>
+                            <?php echo $this->session->flashdata('success_msg'); ?>
+                        </div>
+                        <?php
+                        $this->session->set_flashdata("success_msg", "");
+                    }
+                    ?>
+                    <?php
+                    $error_msg = $this->session->flashdata('error_msg');
+                    if (!empty($error_msg)) {
+                        ?>
+                        <div class="alert alert-warning information col-sm-10" style="border: 2px solid #CC0033;padding: 10px 40px; border-radius: 10px;font-size:16px">
+                            <i class="fa fa-thumbs-o-down fa-fw"></i>
+                            <?php echo $this->session->flashdata('error_msg'); ?>
+                        </div>
+                        <?php
+                        $this->session->set_flashdata("error_msg", "");
+                    }
+                    ?>
+<!--<i class="fa  fa-map-marker fa-fw"></i> Area List-->
+                    <br>
+                </h5>
+                <div class="box-tools pull-right">
+                    <button class="btn btn-box-tool" data-widget="collapse" data-toggle="tooltip" title="Collapse"><i class="fa fa-minus"></i></button>
+                </div>
+            </div>
+
+            <div class="box-body well">
+
+                <div class="box box-primary col-sm-12 animated zoomIn">
+                    <!--                    <div class="box-header with-border">
+                                            <h3 class="box-title"><i class="fa fa-table fa-fw"></i>Table</h3>
+                                        </div> /.box-header -->
+
+                    <br>
+                    <div class="panel panel-body ">
+                        <form class="form-horizontal " action="<?php echo base_url('Preference_control/setSiteValidation'); ?>" method="post" >
+                            <!--</form>-->                   
+                            <div class="col-sm-12 table-responsive">                            
+                                <input type="checkbox" name="site_validation" value="1"  <?php if($unitChk[0]->value == '1')echo 'checked'?>  >&nbsp;<span style="font-size: 120; font-family: fantasy">Site Validations</span><br>
+                                <button type="submit" value="submit" name="submit" class="btn btn-success pull-right "><i class="fa fa-arrow-circle-up"></i> Save</button>
+                            </div>
+                            <input type="hidden" id="table_size" name="table_size" >
+                        </form>  
+                    </div>
+                </div>
+                <script>
+                    $(document).ready(function () {
+                        var tableSize = $('#my_data_table tbody tr').length;
+                        document.getElementById('table_size').value = tableSize;
+//                           alert(tableSize);
+                    });
+
+                    function set_Approval() {
+                    }
+
+                    function load_this_area(this_element) {
+//                    var id_areaList = $(this_element).closest('tr').find("td:first").html();
+                        var id_areaList = $(this_element).closest('tr').find(':nth-child(1)').html();
+                        var name = $(this_element).closest('tr').find(':nth-child(2)').html();
+                        var description = $(this_element).closest('tr').find(':nth-child(3)').html();
+                        var status = $(this_element).closest('tr').find(':nth-child(4)').html();
+//                    alert (id_areaList +' - '+ name+' - '+description +' - '+status );
+
+                        $('#id_areaList').val(id_areaList);
+                        $('#name').val(name);
+                        $('#description').val(description);
+                    }
+
+                </script>
+
+
+                <!--*************************end of creating your amazing application!********************-->
+            </div><!-- /.box-body -->
+            <div class="apnel-footer">
+                <!--Footer-->
+            </div><!-- /.box-footer-->
+        </div><!-- /.box -->
+
+    </section><!-- /.content -->
+</div> <!-- /.content-wrapper -->

@@ -1,0 +1,71 @@
+
+                  <div class="col-sm-8 no-padding" id="print" style="background: #FFF;height:27.8cm;width:21cm;">
+
+                      <style>
+                          #print{
+                              font-family: "Times New Roman";
+                          }
+                          table thead tr th {
+                              background-color: #3c8dbc !important;
+                              color: #fff;
+                              font-size:13px;
+                          }
+                          #print .autoo{
+                              position: absolute !important;
+                              width: 30px ;
+                              height: 30px;
+                          }
+                          .compimg2{
+                              width:100%;
+                              height:100%;
+                          }
+                          .hh1{
+                              font-size:40px;
+                              width:auto;
+                          }
+                          .hh2{
+                              font-size:35px;
+                              width:auto;
+                          }
+                          .hh3{
+                              font-size:30px;
+                              width:auto;
+                          }
+                          .hh4{
+                              font-size:25px;
+                              width:auto;
+                          }
+                          .hh5{
+                              font-size:20px;
+                              width:auto;
+                          }
+                          .p{
+                              font-size:12px;
+                              width:auto;
+                          }
+                          .line{
+                              height: 20px;
+                              background: transparent;
+                              border-top: 1px solid #000;
+                              width:auto;
+                          }
+                          .rect{
+                              height: 20px;
+                              background: transparent;
+                              border: 1px solid #000;
+                              width:auto;
+                          }
+                          .circle{
+                              height: 20px;
+                              background: transparent;
+                              border: 1px solid #000;
+                              border-radius: 50%;
+                              width:auto;
+                          }
+                          #print div{
+                              overflow: hidden;
+                              word-wrap: break-word;
+                          }
+                      </style>
+                  <div class="hh1 autoo ui-draggable ui-draggable-handle ui-resizable" style="width: 227px; height: 61px; color: rgb(51, 51, 51); font-size: 40px; left: 238px; top: 57px;">1234<div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div><div class="compimg autoo ui-draggable ui-draggable-handle ui-resizable" style="height: 161px; width: 171px; left: 41px; top: 15px;"><img class="compimg2" src="https://erplanka.com/erp_demo/assets/img/logo/mislogo.jpg?nocache=584cd9d594e583f1b9d7b75a378108ea650e97b0"><div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div><div class="p autoo ui-draggable ui-draggable-handle ui-resizable" style="left: 235px; top: 23px; width: 291px; height: 28px; color: rgb(51, 51, 51); font-size: 24px;">{companyName}<div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div><div class="datasettable autoo ui-draggable ui-draggable-handle ui-resizable" style="width: 794px; height: 115px; left: 0px; top: 239px;"><table data-dataset="{gridData}" class="table sortable" style="width:100%"><thead><tr class="ui-sortable"><th style="width: 226px; color: rgb(255, 255, 255); font-size: 13px; text-align: center;" data-colname="{2_qty}" class="ui-sortable-handle">{2_qty}</th><th style="width: 100px; color: rgb(255, 255, 255); font-size: 13px;" data-colname="{1_des}" class="ui-sortable-handle">{1_des}</th><th style="width: 100px; color: rgb(255, 255, 255); font-size: 13px;" data-colname="{3_rate}" class="ui-sortable-handle">{3_rate}</th><th style="width: 10px; color: rgb(255, 255, 255); font-size: 13px; text-align: center;" data-colname="{0_item_code}" class="ui-sortable-handle">{0_item_code}</th></tr></thead></table><table></table><div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div><div class="datasettable autoo ui-draggable ui-draggable-handle ui-resizable" style="width: 371px; height: 147px; left: 423px; top: 560px;"><table data-dataset="{itemList}" class="table sortable" style="width:100%"><thead><tr class="ui-sortable"><th style="width:25%;" data-colname="{itemName}" class="ui-sortable-handle">{itemName}</th><th style="width:25%;" data-colname="{percost}" class="ui-sortable-handle">{percost}</th><th style="width:25%;" data-colname="{perDescription}" class="ui-sortable-handle">{perDescription}</th><th style="width:25%;" data-colname="" class="ui-sortable-handle"></th></tr></thead></table><table></table><div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div><div class="datasettable autoo ui-draggable ui-draggable-handle ui-resizable" style="width: 794px; height: 115px; left: 0px; top: 388px;"><table data-dataset="{gridData}" class="table sortable" style="width:100%"><thead><tr class="ui-sortable"><th style="width: 226px; color: rgb(255, 255, 255); font-size: 13px; text-align: center;" data-colname="{2_qty}" class="ui-sortable-handle">{2_qty}</th><th style="width: 200px; color: rgb(255, 255, 255); font-size: 13px; text-align: center;" data-colname="{0_item_code}" class="ui-sortable-handle">{0_item_code}</th><th style="width: 100px; color: rgb(255, 255, 255); font-size: 13px;" data-colname="{1_des}" class="ui-sortable-handle">{1_des}</th><th style="width: 100px; color: rgb(255, 255, 255); font-size: 13px;" data-colname="{3_rate}" class="ui-sortable-handle">{3_rate}</th></tr></thead></table><table></table><div class="ui-resizable-handle ui-resizable-e" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-s" style="z-index: 90;"></div><div class="ui-resizable-handle ui-resizable-se ui-icon ui-icon-gripsmall-diagonal-se" style="z-index: 90;"></div></div></div>
+                  
